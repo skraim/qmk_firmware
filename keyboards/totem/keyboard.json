@@ -16,13 +16,12 @@
     },
     "diode_direction": "COL2ROW",
     "debounce": 5,
-    "features": {
-        "swap_hands": true
+    "matrix_size": {
+        "cols": 5,
+        "rows": 8
     },
-    "split": {
-        "serial": {
-            "driver": "vendor"
-        }
+    "features": {
+        "extrakey": true
     },
     "layouts": {
         "LAYOUT": {
